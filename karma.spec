@@ -3,7 +3,7 @@
 %global group prometheus
 
 Name: karma
-Version: 0.133
+Version: 0.134
 Release: 1%{?dist}
 Summary: Alert dashboard for Prometheus Alertmanager
 License: ASL 2.0
@@ -55,9 +55,17 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Sep 22 2026 Ivan Garcia
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.134-1
+- Update to 0.134
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- [FIXED] Silence ACL rules are now enforced when deleting silences via the proxy #7170
+- [FIXED] Silence matcher sliders and label value suggestions now update correctly
+  when editing a silence or changing the label name #7221
+- [ADDED] Silence ACL rules can now be scoped to specific operations
+  (create, edit, delete) #7170
+* Tue Sep 22 2026 Ivan Garcia <igarcia@cloudox.org> - 0.133-1
 - Bump version to 0.133
-* Mon Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.132
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.132-1
 - Initial packaging for the 0.132 branch
-* Mon Apr 13 2026 Ivan Garcia <igarcia@cloudox.org> - 0.129
+* Mon Apr 13 2026 Ivan Garcia <igarcia@cloudox.org> - 0.129-1
 - Initial packaging for the 0.129 branch
